@@ -1,0 +1,12 @@
+field,type,description
+prediction_id,string,Unique prediction event ID
+customer_row,string/integer,Source traceability ID
+prediction_timestamp,datetime,Score creation time
+model_version,string,Model artifact/version
+churn_probability,float,Predicted churn probability
+risk_tier,category,Low/Moderate/High/Very High
+operating_threshold,float,Frozen threshold
+priority_flag,integer,1 if High/Very High
+intervention_type,category,"Action taken, if any"
+intervention_timestamp,datetime,"Action timestamp, if any"
+observed_churn,binary,Future labeled outcome

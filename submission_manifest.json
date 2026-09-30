@@ -1,0 +1,11 @@
+{
+  "submission": "Telecom Customer Churn Intelligence \u2014 Final Submission",
+  "principle": "single canonical copy per artifact",
+  "source_phases": 14,
+  "file_count": 64,
+  "raw_dataset_count": 1,
+  "model_count": 1,
+  "notebook_count": 1,
+  "app_count": 1,
+  "final_report_count": 2
+}

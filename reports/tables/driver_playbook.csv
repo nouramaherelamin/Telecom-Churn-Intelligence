@@ -1,0 +1,5 @@
+observed_signal,evidence_context,recommended_review,avoid
+International plan = Yes,Phase 4/5 identified a strong association with churn.,"Review international-service experience, pricing/value, and usage context.",Do not assume the plan caused churn.
+Customer service calls >= 4,Strong churn-associated signal in Phase 3/4.,Review unresolved service issues and contact history.,Do not interpret call count as proof of dissatisfaction without case context.
+High daytime minutes,Higher daytime minutes were associated with churn.,"Review usage fit, plan/value alignment, and service experience.",Do not infer that high usage itself causes churn.
+No voice-mail plan,Voice-mail plan presence was associated with lower churn in this dataset.,Use only as a supporting segmentation signal.,Do not treat voice-mail status as a causal retention lever.

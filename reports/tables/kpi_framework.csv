@@ -1,0 +1,10 @@
+kpi,definition,target_or_baseline,type
+Model coverage,% customers assigned a risk tier,100%,Operational
+Priority pool size,High + Very High customers as % of population,Track over time,Operational
+Priority churn rate,Observed churn rate in High + Very High,Track over time,Outcome
+Churn capture,Share of churn cases inside High + Very High,Track over time,Model monitoring
+Risk migration,% moving to a higher risk tier,Track over time,Early warning
+Contact rate,% of High/Very High customers contacted,Track against capacity,Execution
+Retention outcome,% contacted customers retained,Define after intervention data exists,Outcome
+False-positive burden,Customers contacted who would otherwise remain,Track after intervention,Efficiency
+Calibration,Predicted probability vs observed churn,Periodic recalibration check,Model health

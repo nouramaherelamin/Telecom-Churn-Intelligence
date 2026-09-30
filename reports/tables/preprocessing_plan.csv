@@ -1,0 +1,11 @@
+Feature group,Preprocessing,Leakage rule
+Numeric raw features,StandardScaler for Logistic Regression,Fit only inside train/CV folds
+Tree numeric features,No scaling,Trees are scale-invariant
+State,One-hot OR fold-safe encoding trial,Fit only inside CV
+Area code,Categorical trial/drop,Never treat as quantity
+Skewed counts,log1p candidate,Compare inside CV
+Service-call features,raw + nonlinear candidates,Cutoff/encoding derived from training only
+Interactions,trial candidates,Keep only if CV supports
+Charge columns,Exclude from ML,Deterministic/redundant
+total_charge,Analysis only,Revenue proxy; billing period unknown
+SMOTE,Phase 7 only,"If used, inside CV folds"

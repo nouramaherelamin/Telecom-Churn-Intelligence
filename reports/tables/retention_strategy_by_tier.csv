@@ -1,0 +1,5 @@
+risk_tier,objective,priority_level,recommended_action,driver_focus,success_kpi,review_cadence
+Low,Protect baseline retention,Routine,Routine monitoring and broad-value engagement,No intensive intervention based on model risk alone,Churn rate; risk migration rate,Periodic
+Moderate,Prevent risk escalation,Watch,Light-touch engagement and service-experience monitoring,Monitor changes in customer-service activity and usage,Movement into High/Very High; engagement response,Periodic
+High,Reduce near-term churn exposure,Proactive,Prioritized retention outreach plus service review,"Customer-service, international-plan, and usage signals",Churn among contacted customers; retention response,Prompt
+Very High,Protect highest-risk customers,Highest,Priority human review and retention outreach,Review multiple observed churn-associated signals before action,Churn among contacted customers; successful retention outcomes,Immediate

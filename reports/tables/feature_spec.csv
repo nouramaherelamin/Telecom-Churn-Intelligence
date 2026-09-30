@@ -1,0 +1,32 @@
+feature,role,action,transform,reason
+customer_row,identifier,exclude,none,Traceability only; not a real customer ID.
+State,categorical predictor candidate,trial,one-hot / fold-safe encoding,51 levels and small state samples; retain only if CV supports it.
+Area code,categorical predictor candidate,trial/drop,categorical,Near-null Phase 4 association; likely low value.
+International plan,predictor,keep,0/1,Strong association and interpretable.
+Voice mail plan,predictor,keep,0/1,Observed association and interpretable.
+Number vmail messages,predictor,keep,raw + log1p candidate,Activity information beyond plan status; structural zeros.
+Total day minutes,predictor,keep,raw,Largest usage difference and useful candidate.
+Total day calls,predictor,keep,raw,Retain for honest CV comparison.
+Total day charge,revenue proxy,exclude from ML,none,Redundant with day minutes.
+Total eve minutes,predictor,keep,raw,Detectable but smaller association.
+Total eve calls,predictor,keep,raw,Retain for comparison.
+Total eve charge,revenue proxy,exclude from ML,none,Redundant with eve minutes.
+Total night minutes,predictor,keep,raw,Weak/null unadjusted result; retain initially.
+Total night calls,predictor,keep,raw,Retain initially.
+Total night charge,revenue proxy,exclude from ML,none,Redundant with night minutes.
+Total intl minutes,predictor,keep,raw,Detectable association.
+Total intl calls,predictor,keep,raw/log1p candidate,Skewed count.
+Total intl charge,revenue proxy,exclude from ML,none,Redundant with intl minutes.
+Customer service calls,predictor,keep,raw + bucket/4+ candidate,Strong nonlinear association.
+Churn,target,keep,0/1,Binary target.
+cs_calls_4plus,engineered predictor,trial,binary,Captures train-observed nonlinearity.
+cs_calls_bucket,engineered predictor,trial,categorical,0 / 1-3 / 4+ representation.
+total_minutes,engineered predictor,trial,sum,Overall usage summary; test redundancy.
+total_calls,engineered predictor,trial,sum,Overall call summary; test redundancy.
+has_vmail,engineered predictor,trial,binary,Separates structural zero from activity.
+intl_min_per_call,engineered predictor,trial,ratio,International call intensity.
+avg_day_min_per_call,engineered predictor,trial,ratio,Average daytime call duration.
+avg_eve_min_per_call,engineered predictor,trial,ratio,Average evening call duration.
+avg_night_min_per_call,engineered predictor,trial,ratio,Average night call duration.
+intl_plan_x_cs_calls,engineered interaction,trial,product,Tests plan × service-call interaction.
+intl_plan_x_day_minutes,engineered interaction,trial,product,Tests plan × day-usage interaction.

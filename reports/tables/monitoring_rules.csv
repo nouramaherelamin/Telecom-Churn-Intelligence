@@ -1,0 +1,11 @@
+monitor,measurement,comparison,response
+Prediction volume,Daily/weekly row count,Compare with normal operating volume,Investigate sustained spikes/drops
+Churn prevalence,Observed labeled churn rate,Compare with recent labeled cohort,Investigate population shift
+Risk-tier distribution,Low/Moderate/High/Very High shares,Compare with frozen baseline,Investigate tier migration
+Average probability,Mean churn probability,Compare with frozen baseline,Investigate prediction shift
+Feature drift,Input distributions,PSI/KS or suitable distribution test,Review pipeline/model if sustained
+Calibration,Probability vs observed churn,Calibration curve / Brier,Recalibrate if degraded
+PR-AUC,Precision-recall performance,Evaluate on newly labeled cohort,Review model if degraded
+Recall / precision,Performance at frozen threshold,Track on mature labels,Review operating point if business costs change
+Missingness,Input missing-value rate,Compare with training baseline,Investigate data pipeline
+Category novelty,New categorical levels,Track unknown-category frequency,Investigate source changes
